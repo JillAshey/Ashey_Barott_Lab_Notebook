@@ -15,8 +15,8 @@ November 2026 goals and daily notebook entries.
 1. HHMI - draft of research program, get comments from people 
 2. Submit cnidarian sperm paper 
 3. Steven and Sam to review Ptua genome 
-4. Write some paragraphs for epigenetic biomarker paper -- ADD SPECIFICS 
-5. Mcap paper -- ADD SPECIFICS 
+4. Write some paragraphs for epigenetic biomarker paper 
+5. Mcap paper 
 6. Submit WDHOF application
 
 ### Lab work 
@@ -170,15 +170,48 @@ November 2026 goals and daily notebook entries.
 - Working on procb reviews for tpc paper 
 - Katie approved sperm paper -- submitted to biology of reproduction! 
 
+### 20261124
+
+- Working on procb reviews for tpc paper 
+- Katie Ford meeting 
+- Fed anemones 
+
+### 20261125
+
+- Fed anemones  
+- Working on procb reviews for tpc paper 
+- Making HI January schedule 
+
+### 20261126 - 20261129
+
+OFF
+
+### 20261130
+
+- Catch up on emails and messages  
+- Review some freezer inventory for hollie
+- Emma meeting 
+- Ptua edits 
+- Amelia gel 
+- Submitted wdhof app 
+- Plotting phys and tank data for tpc revisions 
+
 
 to do
 
+
+- Resubmit expense report 
+- find guava data for 2020 and 2022 -- on guava computer. may only have 2022 on there, use 2020 data from kristen sheet 
+- get ptua pic from hollie 
+- submit ptua github as static release 
+- submit ptua to biorxiv and gigabyte
+- add examples, sketch out figures - epi biomarkers 
+- read brandon captstone 
+- email conall re jan titrator 
 - upload rerun of mirdeep2 to cnidarian sperm repo 
 - send amelia letter to katie 
-- work on adding examples to epigenetic paper, edit biomarker section 
 - Schedule meeting with Colin and Katie 
 - HHMI app
-- sam to read ptua ?
 - apply for mbl course 
 - mcap mirna target prediction
 - email colleen bove re guest lecture at ursinus 
