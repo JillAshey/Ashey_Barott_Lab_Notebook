@@ -196,26 +196,34 @@ OFF
 - Submitted wdhof app 
 - Plotting phys and tank data for tpc revisions 
 
+## How did I do on my goals this month? 
 
-to do
+### Writing and manuscripts 
+
+1. HHMI - draft of research program, get comments from people -- sort of, I kinda hate it. 
+2. Submit cnidarian sperm paper - success
+3. Steven and Sam to review Ptua genome - Steven and Hollie reviewed, good to submit 
+4. Write some paragraphs for epigenetic biomarker paper -- success
+5. Mcap paper -- nope
+6. Submit WDHOF application -- success
+
+### Lab work 
+
+1. Protein for Jan 2026 and May 2025 samples -- nope
+2. Airbrushing for Oct 2026 samples -- nope
+	- See if guava works?
+3. Extractions / sample processing for Mcap samples -- maybe? -- nope
+4. Sampling for Nvec early development -- nope
+5. Ben diapause project sampling -- yes
+
+### Data analysis
+
+1. Upload Mcap DT small RNA data to NCBI -- nope
+2. Mcap DT miRNA ID -- success
+3. Mcap DT miRNA-mRNA target predictions -- nope
+
+### Field work / travel 
+
+1. Think about Jan 2027 HI visit -- yes, need to finalize dates and book stuff in December 
 
 
-- Resubmit expense report 
-- find guava data for 2020 and 2022 -- on guava computer. may only have 2022 on there, use 2020 data from kristen sheet 
-- get ptua pic from hollie 
-- submit ptua github as static release 
-- submit ptua to biorxiv and gigabyte
-- add examples, sketch out figures - epi biomarkers 
-- read brandon captstone 
-- email conall re jan titrator 
-- upload rerun of mirdeep2 to cnidarian sperm repo 
-- send amelia letter to katie 
-- Schedule meeting with Colin and Katie 
-- HHMI app
-- apply for mbl course 
-- mcap mirna target prediction
-- email colleen bove re guest lecture at ursinus 
-- ask upenn about open access charges for publishing in evo applications nrajpal@upenn.edu
-
-
-maybe email leslie babonis and jake warner re NIH apps?
