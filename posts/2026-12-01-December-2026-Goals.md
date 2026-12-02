@@ -36,23 +36,27 @@ December 2026 goals and daily notebook entries.
 
 ### 20261201
 
-- TPC manuscript revisions 
-- Tay practice talk 
+- TPC manuscript revisions - done, sent to Katie for review 
+- Tay practice research talk 
 - Emails 
+- Resubmitted expense report 
 
+### 20261202
+
+- Epigenetic biomarkers writing 
+- Read brandon capstone 
+- Sent TPC revisions to coauthors 
+- Tay practice teaching talk 
 
 
 to do
 
-- Resubmit expense report 
+- ask pooja for documentation on pcomp 
 - get ptua pic from hollie 
 - submit ptua github as static release 
 - submit ptua to biorxiv and gigabyte
-- add examples, sketch out figures - epi biomarkers 
-- read brandon captstone 
 - email conall re jan titrator 
 - upload rerun of mirdeep2 to cnidarian sperm repo 
-- Schedule meeting with Colin and Katie 
 - HHMI app
 - apply for mbl course 
 - mcap mirna target prediction
