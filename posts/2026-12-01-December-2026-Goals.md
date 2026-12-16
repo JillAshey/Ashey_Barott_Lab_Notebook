@@ -22,6 +22,7 @@ December 2026 goals and daily notebook entries.
 1. Ben diapause project sampling
 2. Protein for Jan 2026 and May 2025 samples 
 3. Plan out cnidarian sperm experiments and protocols for spring
+4. Plan out Nvec diapause sample processing 
 
 ### Data analysis
 
@@ -45,22 +46,104 @@ December 2026 goals and daily notebook entries.
 
 - Epigenetic biomarkers writing 
 - Read brandon capstone 
-- Sent TPC revisions to coauthors 
+- Sent TPC revisions to coauthors and addressed them
 - Tay practice teaching talk 
+- Lab meeting 
 
+### 20261203
+
+- Resubmitted TPC paper 
+- Working on HHMI app -- professional development and signficant article parts
+- Amelia gels 
+- Filled out HIMB visitor forms and requested housing 
+
+### 20261204
+
+- Emails 
+- Looking over protocols for bradford protein assay and phallodin stain 
+- Read maya paper 
+
+### 20261206
+
+- HHMI writing 
+
+### 20261207
+
+- Nvec sampling week 12
+- Emma meeting
+- Anemone check 
+- HHMI theme 3 writing 
+- Wrote up phalloidin protocol 
+
+### 20261208
+
+- Maya meeting 
+- HHMI theme 2 writing 
+- Ran psRNAtarget on mcap data -- a few iterations 
+- Katie Colin meeting 
+- Anemone check 
+- Booked flights for Jan trip 
+
+### 20261209
+
+- HHMI writing 
+- Submitted Ptua genome paper to Gigabyte + static release on github 
+- Anemone check + data plotting 
+
+### 20261210
+
+- HHMI writing 
+- Submitted Ptua to biorxiv
+- Anemone check 
+- Ordered phalloidin
+
+### 20261211
+
+- HHMI writing 
+- HHMI reviewing application 
+- Brandon survey
+- Anemone check 
+
+### 20261212
+
+- Travel to RI
+
+### 20261213
+
+- Submitted HHMI app! 
+
+### 20261214
+
+- Transported corals to Penn 
+- Anemone check 
+
+### 20261215
+
+- Anemone check and plotting 
+- Ptua genome data checks 
+
+### 20261216
+
+- Emma meeting 
+- Randi meeting 
+- Ptua mitogenome reannotating 
+- Ariana meeting 
 
 to do
 
-- ask pooja for documentation on pcomp 
-- get ptua pic from hollie 
-- submit ptua github as static release 
-- submit ptua to biorxiv and gigabyte
-- email conall re jan titrator 
+- read methods and results of Ariana mcap paper 
+- review for cons phys
+- send abhinav list of resources 
+- read through biomarker paper and edit, add to methods 
 - upload rerun of mirdeep2 to cnidarian sperm repo 
-- HHMI app
-- apply for mbl course 
-- mcap mirna target prediction
-- ask upenn about open access charges for publishing in evo applications nrajpal@upenn.edu
+- prepare protocols for jan ben sample processing 
+
+
+
+to do for ptua
+
+- genome needs to be fully uploaded -- emailed ncbi
+- upload mito genome -- rerunning mitohifi
 
 
 maybe email leslie babonis and jake warner re NIH apps?

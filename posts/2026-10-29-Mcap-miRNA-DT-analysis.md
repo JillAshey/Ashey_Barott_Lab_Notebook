@@ -866,6 +866,12 @@ Rerun quantifier with the clean fastas as input. Submitted batch job 1906954. No
 
 try gene ext for polyA libraries?
 
+### psRNATarget 
+
+Tried running [psRNATarget](https://www.zhaolab.org/psRNATarget/analysis), which [Fridrich et al. 2020](https://doi.org/10.1038/s41467-020-20003-8), [Fridrich et al. 2023](https://doi.org/10.1016/j.celrep.2023.113072), and [Grinbalt et al. 2026](https://doi.org/10.1111/mec.70689) used. They used the following parameters (which I also used): Maximum expectation score 2, GU penalty 0.5, extra weight seed 1.5, mismatches in seed 2, other mismatches 1, penalty for opening a gap 2, penalty for extending the gap 0.5, HSP size 19, seed region 2–13. 
+
+Very cool tool! Super quick and easy to use. I just upload my miRNA and target fasta files and then submit them with the specified parameters. It ran in ~2 mins. I rerunning and changing some things--ran with max expectation score of 5 and enabled the UPE to be set to 25. 
+
 
 
 /home/jillashey_uri_edu/.conda/envs/targetfinder
