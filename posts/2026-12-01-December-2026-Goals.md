@@ -128,22 +128,40 @@ December 2026 goals and daily notebook entries.
 - Randi meeting 
 - Ptua mitogenome reannotating 
 - Ariana meeting 
+- Cons phys review 
+- Anemone feed 
+- Amelia gel help
+
+### 20261217
+
+- Protein plate for jan 2026 and updating data 
+- Anemone feed 
+- Amelia gel help
+- answered primary questions on ptua genome 
+- Submitted conservation phys review
+- Updated mito stuff for ptua 
+
+to do 12/18
+
+- mtorf start for 7 samples 
+- feed corals
+- feed anemones 
+- protein plate for may 2025 
 
 to do
 
-- read methods and results of Ariana mcap paper 
-- review for cons phys
-- send abhinav list of resources 
 - read through biomarker paper and edit, add to methods 
+- check in on ptua genome submission for ncbi
+- Marcelina PCR -- 7 samples 
+- marcelina photos https://docs.google.com/spreadsheets/d/1VDZGOb_vg5cXvTQEpfqSMyItR1RNpAK-E2tmRnkJe9Q/edit?gid=0#gid=0
+- Protein for may 2025
+- send abhinav list of resources 
 - upload rerun of mirdeep2 to cnidarian sperm repo 
 - prepare protocols for jan ben sample processing 
+- read methods and results of Ariana mcap paper 
 
 
 
-to do for ptua
-
-- genome needs to be fully uploaded -- emailed ncbi
-- upload mito genome -- rerunning mitohifi
 
 
 maybe email leslie babonis and jake warner re NIH apps?
